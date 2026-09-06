@@ -1,7 +1,7 @@
 # Yuqing Wang
 
 I am a master's student at [Peking University](https://www.pku.edu.cn/), advised by [Prof. Fan Zhang](https://scholar.google.com/citations?user=dc1TzLoAAAAJ).
-Previously, I completed my undergraduate studies in the School of Electronic Information at [Wuhan University(https://www.whu.edu.cn/)], where I studied in the Artificial Intelligence Class.
+Previously, I completed my undergraduate studies in the School of Electronic Information at [Wuhan University](https://www.whu.edu.cn/), where I studied in the Artificial Intelligence Class.
 
 My research interests include **spatial intelligence, spatial representations, interpretable AI, and urban AI**. 
 I study how AI systems represent and reason about spatial information, with a current focus on visual navigation, functional landmarks, and cognitive maps. 
